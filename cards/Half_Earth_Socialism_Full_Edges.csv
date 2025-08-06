@@ -1,0 +1,41 @@
+Source,Target,Relation Type,Direction,Line Style
+Half-Earth Socialism,Planetary Boundaries,grounded in,→,solid
+Half-Earth Socialism,Simulation Game,implemented as,→,solid
+Simulation Game,Participatory Simulation,modeled as,→,solid
+Half-Earth Socialism,Central Planning,involves,→,dashed
+Central Planning,Supply Chain Labor,causes,→,dashed
+Green Colonialism,Half-Earth Socialism,criticized by,→,dashed
+Green Colonialism,North-South Carbon Divide,exacerbates,→,solid
+Low-tech Solutions,Agroecology,supports,↔,solid
+Indigenous Science,Decolonizing Academia,influences,→,solid
+Planetary Boundaries,Climate Modeling Limitations,limited by,→,dashed
+Eco-Literacy,Climate Anxiety,mitigates,→,solid
+Utopian Imagination,Half-Earth Socialism,inspires,→,solid
+Global South Movements,Green Colonialism,criticizes,→,dashed
+Half-Earth Socialism,Eco-Literacy,promotes,→,solid
+Eco-Literacy,Utopian Imagination,enhances,→,solid
+Utopian Imagination,Post-Scarcity Economy,imagines,→,solid
+Post-Scarcity Economy,Planned Scarcity,contrasts with,↔,dashed
+Planned Scarcity,Central Planning,enabled by,→,solid
+Citizen Assemblies,Half-Earth Socialism,implements,→,solid
+Universal Basic Services,Post-Scarcity Economy,supports,→,solid
+Rare Earth Extraction,Supply Chain Labor,drives,→,solid
+Rare Earth Extraction,North-South Carbon Divide,exacerbates,→,dashed
+Decolonizing Academia,Green Colonialism,criticizes,→,dashed
+Agroecology,Protected Land Zones,requires,→,solid
+Anti-Colonial Ecologies,Indigenous Science,draws on,→,solid
+Critical Physical Geography,Planetary Boundaries,extends,→,solid
+Climate Modeling Limitations,Technoutopianism,questions,→,dashed
+Citizen Assemblies,Decolonizing Academia,facilitates,→,solid
+Decolonizing Academia,Indigenous Science,validates,→,solid
+Anti-Colonial Ecologies,Global South Movements,aligned with,↔,solid
+Green Colonialism,Carbon Market Logic,justified by,→,dashed
+Carbon Market Logic,Technoutopianism,embedded in,→,solid
+Technoutopianism,Low-tech Solutions,contrasts with,↔,dashed
+Agroecology,Low-tech Solutions,complements,↔,solid
+Protected Land Zones,Planetary Boundaries,supports,→,solid
+Eco-Social Accounting,Half-Earth Socialism,proposed by,→,solid
+Eco-Social Accounting,Universal Basic Services,justifies,→,solid
+Supply Chain Labor,Global South Movements,mobilizes,→,solid
+Climate Anxiety,Global South Movements,drives,→,solid
+Climate Anxiety,Citizen Assemblies,calls for,→,solid
